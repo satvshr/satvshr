@@ -1,4 +1,7 @@
-## 🌐 Socials:
+# About Me:
+I like taking [pictures](https://satvshr.netlify.app/).
+
+# 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/satvshr#1385) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/satvik-mishra-318194275)
 
 # 📊 GitHub Stats:
